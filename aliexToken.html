@@ -2,10 +2,9 @@
 </head>
 
 <body>
+<script src="src/aliexToken.js"></script>
 <script>
-      
-        var link=prompt("idnya mana?")
-        window.location.href = "https://login.aliexpress.com/tokenLogin.htm?aid="+link;
-    
-      </script>
+  var link = prompt("idnya mana?");
+  window.location.href = buildAliexTokenUrl(link);
+</script>
 </body>
