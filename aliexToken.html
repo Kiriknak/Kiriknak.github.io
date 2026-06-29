@@ -4,8 +4,12 @@
 <body>
 <script>
       
-        var link=prompt("idnya mana?")
-        window.location.href = "https://login.aliexpress.com/tokenLogin.htm?aid="+link;
+        var link=prompt("idnya mana?");
+        if (link !== null && /^[a-zA-Z0-9_-]+$/.test(link)) {
+          window.location.href = "https://login.aliexpress.com/tokenLogin.htm?aid=" + encodeURIComponent(link);
+        } else if (link !== null) {
+          alert("Invalid input: only alphanumeric characters, hyphens, and underscores are allowed.");
+        }
     
       </script>
 </body>
