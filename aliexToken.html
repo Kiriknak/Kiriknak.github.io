@@ -3,9 +3,11 @@
 
 <body>
 <script>
-      
-        var link=prompt("idnya mana?")
-        window.location.href = "https://login.aliexpress.com/tokenLogin.htm?aid="+link;
-    
-      </script>
+    var link = prompt("idnya mana?");
+    if (link === null || link.trim() === "") {
+      document.body.innerText = "Error: no ID provided. Please reload and enter a valid ID.";
+    } else {
+      window.location.href = "https://login.aliexpress.com/tokenLogin.htm?aid=" + encodeURIComponent(link.trim());
+    }
+</script>
 </body>
