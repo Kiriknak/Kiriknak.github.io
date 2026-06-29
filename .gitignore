@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.bin
+*.elf
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Mining binaries
+lolMiner
+teamredminer*
+priyatama
